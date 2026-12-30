@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Service Details | Vinayak Vihar Construction &amp; Developer's</title>
+  <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  <link rel="stylesheet" href="assets/css/venobox.min.css">
+  <link rel="stylesheet" href="assets/css/swiper.min.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/vinayak-vihar.css">
+</head>
+<body>
+  <div id="vv-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="bg-img" data-background="assets/img/bg-img/page-header-bg.png"></div>
+      <div class="overlay"></div>
+      <div class="container">
+        <div class="page-header-content">
+          <h1 class="title" id="vv-srv-title">Service Details</h1>
+          <h4 class="sub-title"><a class="home" href="index.html">Home</a><span class="icon">-</span><span class="inner-page">Service Details</span></h4>
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="vv-section vv-section-white">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-8">
+            <img id="vv-srv-img" src="assets/img/service/service-img-1.png" alt="" class="rounded-4 shadow-sm w-100 mb-4" style="max-height:420px; object-fit:cover;">
+
+            <h2 class="h3 text-navy mb-3">What Is Included / Scope of Work</h2>
+            <ul id="vv-srv-scope" class="list-group list-group-flush mb-5"></ul>
+
+            <h2 class="h3 text-navy mb-3">Our 4-Step Process</h2>
+            <div id="vv-srv-process" class="row g-3 mb-5"></div>
+
+            <h2 class="h3 text-navy mb-3">Linked Projects from Our Work</h2>
+            <div id="vv-srv-projects" class="row g-3 mb-5"></div>
+
+            <h2 class="h3 text-navy mb-3">Frequently Asked Questions</h2>
+            <div id="vv-srv-faqs" class="accordion"></div>
+          </div>
+
+          <div class="col-lg-4">
+            <div class="vv-form-card sticky-top" style="top:110px;">
+              <span class="vv-eyebrow mb-2">Take Action</span>
+              <h3 class="h4 text-navy mb-2">Request Site Visit or Estimate</h3>
+              <p class="small mb-4">Get a clear scope discussion and quotation for this service in Bhagalpur &amp; nearby areas.</p>
+              <div class="d-grid gap-2 mb-4">
+                <button type="button" id="vv-srv-enquire-btn" class="vv-btn vv-btn-primary">
+                  <i class="fa-solid fa-calendar-check" aria-hidden="true"></i> Request a Site Visit
+                </button>
+                <a id="vv-srv-wa-btn" href="#" target="_blank" rel="noopener" class="vv-btn vv-btn-whatsapp">
+                  <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp Enquiry
+                </a>
+                <a href="tel:+919800000000" class="vv-btn vv-btn-navy">
+                  <i class="fa-solid fa-phone" aria-hidden="true"></i> Call Team
+                </a>
+              </div>
+              <hr>
+              <h4 class="h6 text-navy mb-2">All We Build Services</h4>
+              <div id="vv-srv-sidebar-links" class="d-flex flex-column gap-1"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="vv-footer-mount"></div>
+    <script src="assets/js/vv-data.js"></script>
+  <script src="assets/js/vv-app.js"></script>
+  <script src="assets/js/vendor/jquary-3.7.1.min.js"></script>
+  <script src="assets/js/vendor/bootstrap-bundle.js"></script>
+  <script src="assets/js/vendor/imagesloaded-pkgd.js"></script>
+  <script src="assets/js/vendor/waypoints.min.js"></script>
+  <script src="assets/js/vendor/venobox.min.js"></script>
+  <script src="assets/js/vendor/odometer.min.js"></script>
+  <script src="assets/js/vendor/meanmenu.js"></script>
+  <script src="assets/js/vendor/swiper.min.js"></script>
+  <script src="assets/js/vendor/gsap.min.js"></script>
+  <script src="assets/js/vendor/scroll-trigger.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const params = new URLSearchParams(location.search);
+      const slug = params.get("service") || "residential";
+      const DATA = window.VV_DATA;
+      const srv = DATA.services[slug] || DATA.services.residential;
+
+      document.title = `${srv.title} | Vinayak Vihar`;
+      document.getElementById("vv-srv-crumb").textContent = srv.title;
+      document.getElementById("vv-srv-title").textContent = srv.title;
+      document.getElementById("vv-srv-subtitle").textContent = srv.subtitle;
+      const img = document.getElementById("vv-srv-img");
+      img.src = srv.image;
+      img.alt = srv.title;
+
+      document.getElementById("vv-srv-scope").innerHTML = srv.scope.map((item) => `
+        <li class="list-group-item px-0 py-2 d-flex align-items-start gap-2">
+          <i class="fa-solid fa-circle-check text-success mt-1" aria-hidden="true"></i>
+          <span>${item}</span>
+        </li>
+      `).join("");
+
+      document.getElementById("vv-srv-process").innerHTML = srv.process.map((step, i) => `
+        <div class="col-sm-3 col-6">
+          <div class="p-3 rounded-3 border bg-light text-center h-100">
+            <div class="badge bg-warning text-dark rounded-pill mb-2">Step ${i + 1}</div>
+            <div class="fw-bold text-navy">${step}</div>
+          </div>
+        </div>
+      `).join("");
+
+      const related = DATA.projects.filter((p) => p.serviceSlug === srv.slug);
+      const showProjects = related.length ? related : DATA.projects.slice(0, 2);
+      document.getElementById("vv-srv-projects").innerHTML = showProjects.map((p) => `
+        <div class="col-md-6">
+          <div class="vv-card">
+            <div class="vv-card-media"><img src="${p.image}" alt="${p.name}"></div>
+            <div class="vv-card-body">
+              <h3 class="h5">${p.name}</h3>
+              <p class="small text-muted mb-2">${p.location} &bull; ${p.status}</p>
+              <a href="project-details.html?id=${p.id}" class="vv-cat-link">View Project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            </div>
+          </div>
+        </div>
+      `).join("");
+
+      document.getElementById("vv-srv-faqs").innerHTML = srv.faqs.map((f, idx) => `
+        <div class="accordion-item">
+          <h3 class="accordion-header">
+            <button class="accordion-button ${idx ? "collapsed" : ""}" type="button" data-bs-toggle="collapse" data-bs-target="#faq-${idx}">
+              ${f.q}
+            </button>
+          </h3>
+          <div id="faq-${idx}" class="accordion-collapse collapse ${idx ? "" : "show"}">
+            <div class="accordion-body">${f.a}</div>
+          </div>
+        </div>
+      `).join("");
+
+      document.getElementById("vv-srv-enquire-btn").setAttribute("data-vv-enquire", `Service: ${srv.title}`);
+      document.getElementById("vv-srv-wa-btn").href = `https://wa.me/${DATA.company.whatsappNumber}?text=${encodeURIComponent("Hello Vinayak Vihar, I would like an estimate / site visit for " + srv.title)}`;
+
+      document.getElementById("vv-srv-sidebar-links").innerHTML = Object.values(DATA.services).map((item) => `
+        <a href="service-details.html?service=${item.slug}" class="py-1 px-2 rounded ${item.slug === srv.slug ? "bg-warning-subtle fw-bold text-dark" : "text-secondary"}">
+          ${item.title}
+        </a>
+      `).join("");
+    });
+  </script>
+</body>
+</html>

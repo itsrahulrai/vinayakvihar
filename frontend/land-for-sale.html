@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Land for Sale — Residential &amp; Commercial Plots | Vinayak Vihar</title>
+  <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  <link rel="stylesheet" href="assets/css/venobox.min.css">
+  <link rel="stylesheet" href="assets/css/swiper.min.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/vinayak-vihar.css">
+</head>
+<body>
+  <div id="vv-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="bg-img" data-background="assets/img/bg-img/page-header-bg.png"></div>
+      <div class="overlay"></div>
+      <div class="container">
+        <div class="page-header-content">
+          <h1 class="title">Land for Sale — Residential &amp; Commercial Plots</h1>
+          <h4 class="sub-title"><a class="home" href="index.html">Home</a><span class="icon">-</span><span class="inner-page">Land for Sale — Residential &amp; Commercial Plots</span></h4>
+          <p class="text-light opacity-75 mt-3 mb-0" style="max-width:680px">Separate Residential Plots and Commercial Plots with Plot ID, dimensions, road width, and availability status.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="vv-section">
+      <div class="container">
+        <div class="vv-callout mb-4">
+          <i class="fa-solid fa-circle-info me-2" aria-hidden="true"></i>
+          <strong>Verification Note:</strong> Price, title, boundaries, and availability must be verified before purchase. Always include the Plot ID in your enquiry.
+        </div>
+
+        <div class="vv-filter-bar">
+          <div class="vv-filter-tabs" role="group" aria-label="Plot category">
+            <button type="button" class="vv-filter-btn is-active" data-type="All">All Plots</button>
+            <button type="button" class="vv-filter-btn" data-type="Residential Plots">Residential Plots</button>
+            <button type="button" class="vv-filter-btn" data-type="Commercial Plots">Commercial Plots</button>
+          </div>
+          <search>
+            <label for="vv-plot-search" class="visually-hidden">Search by Plot ID or location</label>
+            <input type="search" id="vv-plot-search" class="form-control" placeholder="Search Plot ID or location..." style="min-width:240px;">
+          </search>
+        </div>
+
+        <div id="vv-plots-grid" class="row g-4"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="vv-footer-mount"></div>
+    <script src="assets/js/vv-data.js"></script>
+  <script src="assets/js/vv-app.js"></script>
+  <script src="assets/js/vendor/jquary-3.7.1.min.js"></script>
+  <script src="assets/js/vendor/bootstrap-bundle.js"></script>
+  <script src="assets/js/vendor/imagesloaded-pkgd.js"></script>
+  <script src="assets/js/vendor/waypoints.min.js"></script>
+  <script src="assets/js/vendor/venobox.min.js"></script>
+  <script src="assets/js/vendor/odometer.min.js"></script>
+  <script src="assets/js/vendor/meanmenu.js"></script>
+  <script src="assets/js/vendor/swiper.min.js"></script>
+  <script src="assets/js/vendor/gsap.min.js"></script>
+  <script src="assets/js/vendor/scroll-trigger.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      let activeType = "All";
+      let searchQuery = "";
+      const grid = document.getElementById("vv-plots-grid");
+
+      function badgeClass(status) {
+        if (status === "Available") return "vv-badge-available";
+        if (status === "Reserved") return "vv-badge-reserved";
+        return "vv-badge-sold";
+      }
+
+      function render() {
+        const list = window.VV_DATA.plots.filter((p) => {
+          const tOk = activeType === "All" || p.type === activeType;
+          const q = searchQuery.trim().toLowerCase();
+          const qOk = !q || p.id.toLowerCase().includes(q) || p.title.toLowerCase().includes(q) || p.location.toLowerCase().includes(q);
+          return tOk && qOk;
+        });
+
+        grid.innerHTML = list.length ? list.map((p) => `
+          <div class="col-lg-6">
+            <div class="vv-card">
+              <div class="vv-card-media">
+                <img src="${p.image}" alt="${p.title}">
+                <div class="vv-badge-row">
+                  <span class="vv-badge vv-badge-navy">${p.id}</span>
+                  <span class="vv-badge ${badgeClass(p.availability)}">${p.availability}</span>
+                </div>
+              </div>
+              <div class="vv-card-body">
+                <span class="small fw-bold text-uppercase text-muted">${p.type}</span>
+                <h3>${p.title}</h3>
+                <p class="small text-muted mb-0"><i class="fa-solid fa-location-dot me-1" aria-hidden="true"></i>${p.location}</p>
+                <div class="vv-spec-grid">
+                  <div class="vv-spec-item"><strong>Plot ID</strong><span>${p.id}</span></div>
+                  <div class="vv-spec-item"><strong>Area</strong><span>${p.area}</span></div>
+                  <div class="vv-spec-item"><strong>Dimensions</strong><span>${p.dimensions}</span></div>
+                  <div class="vv-spec-item"><strong>Road Access</strong><span>${p.roadAccess}</span></div>
+                </div>
+                <div class="vv-card-footer">
+                  <span class="vv-price">${p.price}</span>
+                  <button type="button" class="vv-btn vv-btn-primary btn-sm" data-vv-enquire="Plot Enquiry — ${p.id} (${p.title})">
+                    Enquire Plot ${p.id}
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        `).join("") : `<div class="col-12"><div class="vv-callout">No plots match your search.</div></div>`;
+      }
+
+      document.querySelectorAll("[data-type]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("[data-type]").forEach((b) => b.classList.remove("is-active"));
+          btn.classList.add("is-active");
+          activeType = btn.getAttribute("data-type");
+          render();
+        });
+      });
+
+      document.getElementById("vv-plot-search").addEventListener("input", (e) => {
+        searchQuery = e.target.value;
+        render();
+      });
+
+      render();
+    });
+  </script>
+</body>
+</html>

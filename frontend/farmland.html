@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Farmland — Agricultural Land Listings | Vinayak Vihar</title>
+  <link rel="shortcut icon" type="image/x-icon" href="assets/img/favicon.png">
+  <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+  <link rel="stylesheet" href="assets/css/fontawesome.min.css">
+  <link rel="stylesheet" href="assets/css/venobox.min.css">
+  <link rel="stylesheet" href="assets/css/swiper.min.css">
+  <link rel="stylesheet" href="assets/css/main.css">
+  <link rel="stylesheet" href="assets/css/vinayak-vihar.css">
+</head>
+<body>
+  <div id="vv-header-mount"></div>
+
+  <main id="main-content">
+    <section class="page-header">
+      <div class="bg-img" data-background="assets/img/bg-img/page-header-bg.png"></div>
+      <div class="overlay"></div>
+      <div class="container">
+        <div class="page-header-content">
+          <h1 class="title">Farmland — Agricultural Land Listings</h1>
+          <h4 class="sub-title"><a class="home" href="index.html">Home</a><span class="icon">-</span><span class="inner-page">Farmland — Agricultural Land Listings</span></h4>
+          <p class="text-light opacity-75 mt-3 mb-0" style="max-width:680px">Dedicated agricultural land opportunities with acreage, access road, water/electricity details, and verification.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="vv-section">
+      <div class="container">
+        <div class="vv-callout mb-4">
+          <i class="fa-solid fa-seedling text-success me-2" aria-hidden="true"></i>
+          <strong>Land-Use &amp; Title Note:</strong> Land-use classification and title documents are shared only when verified and approved. Contact us to arrange a physical site inspection.
+        </div>
+
+        <div id="vv-farmland-grid" class="row g-4"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="vv-footer-mount"></div>
+    <script src="assets/js/vv-data.js"></script>
+  <script src="assets/js/vv-app.js"></script>
+  <script src="assets/js/vendor/jquary-3.7.1.min.js"></script>
+  <script src="assets/js/vendor/bootstrap-bundle.js"></script>
+  <script src="assets/js/vendor/imagesloaded-pkgd.js"></script>
+  <script src="assets/js/vendor/waypoints.min.js"></script>
+  <script src="assets/js/vendor/venobox.min.js"></script>
+  <script src="assets/js/vendor/odometer.min.js"></script>
+  <script src="assets/js/vendor/meanmenu.js"></script>
+  <script src="assets/js/vendor/swiper.min.js"></script>
+  <script src="assets/js/vendor/gsap.min.js"></script>
+  <script src="assets/js/vendor/scroll-trigger.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const grid = document.getElementById("vv-farmland-grid");
+      grid.innerHTML = window.VV_DATA.farmlands.map((f) => `
+        <div class="col-lg-6">
+          <div class="vv-card">
+            <div class="vv-card-media">
+              <img src="${f.image}" alt="${f.title}">
+              <div class="vv-badge-row">
+                <span class="vv-badge vv-badge-navy">${f.id}</span>
+                <span class="vv-badge vv-badge-available">${f.availability}</span>
+              </div>
+            </div>
+            <div class="vv-card-body">
+              <h3>${f.title}</h3>
+              <p class="small text-muted mb-0"><i class="fa-solid fa-location-dot me-1" aria-hidden="true"></i>${f.location}</p>
+              <div class="vv-spec-grid">
+                <div class="vv-spec-item"><strong>Area</strong><span>${f.area}</span></div>
+                <div class="vv-spec-item"><strong>Road Access</strong><span>${f.access}</span></div>
+                <div class="vv-spec-item" style="grid-column:span 2;"><strong>Water &amp; Electricity</strong><span>${f.utilities}</span></div>
+              </div>
+              <div class="vv-card-footer">
+                <span class="vv-price">${f.price}</span>
+                <div class="d-flex gap-2">
+                  <a href="contact.html" class="vv-btn vv-btn-navy btn-sm">Directions / Office</a>
+                  <button type="button" class="vv-btn vv-btn-primary btn-sm" data-vv-enquire="Farmland Enquiry — ${f.id} (${f.title})">Enquire</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    });
+  </script>
+</body>
+</html>
