@@ -19,9 +19,25 @@
   <link rel="stylesheet" href="assets/css/twentytwenty.min.css">
   <link rel="stylesheet" href="assets/css/swiper.min.css">
   <link rel="stylesheet" href="assets/css/main.css">
-  <link rel="stylesheet" href="assets/css/vinayak-vihar.css?v=26">
+  <link rel="stylesheet" href="assets/css/vinayak-vihar.css?v=100">
 </head>
 <body>
+
+  <!-- Architectural Preloader & Top Scroll Progress -->
+  <div id="vv-preloader" class="vv-preloader" aria-hidden="true">
+    <div class="vv-preloader-inner">
+      <svg width="54" height="54" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <rect x="1.5" y="1.5" width="41" height="41" rx="4" fill="#0B1220" stroke="#CAA05C" stroke-width="1.6"/>
+        <path d="M9.5 17.5L22 8.5L34.5 17.5" stroke="#F0C97D" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
+        <path d="M12 19.5L17.5 33L22 22.5L26.5 33L32 19.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+        <path d="M17.5 19.5L22 29.5L26.5 19.5" stroke="#CAA05C" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter"/>
+        <line x1="10" y1="36.5" x2="34" y2="36.5" stroke="#CAA05C" stroke-width="1.5" stroke-linecap="square"/>
+      </svg>
+      <span class="vv-preloader-name">VINAYAK VIHAR</span>
+      <div class="vv-preloader-bar"><span></span></div>
+    </div>
+  </div>
+  <div id="vv-scroll-progress" class="vv-scroll-progress" aria-hidden="true"></div>
 
   <!-- Header, Search Popup, Sidebar & Mobile Drawer mounted here -->
   <div id="vv-header-mount"></div>
@@ -147,70 +163,80 @@
       <!-- 4-Pillar Architectural Trust Strip (Placed Right After Hero) -->
       <section class="vv-trust-strip">
         <div class="container">
-          <div class="vv-ref-bar">
-            <a href="we-build.html" class="vv-ref-bar-item">
-              <div class="vv-ref-top">
-                <span class="vv-ref-tag">01 / EXECUTION</span>
-                <i class="fa-solid fa-arrow-up-right vv-ref-arrow" aria-hidden="true"></i>
+          <div class="swiper vv-trust-swiper">
+            <div class="swiper-wrapper vv-ref-bar">
+              <div class="swiper-slide">
+                <a href="we-build.html" class="vv-ref-bar-item">
+                  <div class="vv-ref-top">
+                    <span class="vv-ref-tag">01 / EXECUTION</span>
+                    <i class="fa-solid fa-arrow-up-right vv-ref-arrow" aria-hidden="true"></i>
+                  </div>
+                  <div class="vv-ref-main">
+                    <div class="vv-ref-bar-ico"><i class="fa-regular fa-house" aria-hidden="true"></i></div>
+                    <div>
+                      <strong>Quality Construction</strong>
+                      <span>RCC &amp; turnkey residential/commercial builds</span>
+                    </div>
+                  </div>
+                </a>
               </div>
-              <div class="vv-ref-main">
-                <div class="vv-ref-bar-ico"><i class="fa-regular fa-house" aria-hidden="true"></i></div>
-                <div>
-                  <strong>Quality Construction</strong>
-                  <span>RCC &amp; turnkey residential/commercial builds</span>
-                </div>
-              </div>
-            </a>
 
-            <a href="our-work.html" class="vv-ref-bar-item">
-              <div class="vv-ref-top">
-                <span class="vv-ref-tag">02 / TIMELINE</span>
-                <i class="fa-solid fa-arrow-up-right vv-ref-arrow" aria-hidden="true"></i>
+              <div class="swiper-slide">
+                <a href="our-work.html" class="vv-ref-bar-item">
+                  <div class="vv-ref-top">
+                    <span class="vv-ref-tag">02 / TIMELINE</span>
+                    <i class="fa-solid fa-arrow-up-right vv-ref-arrow" aria-hidden="true"></i>
+                  </div>
+                  <div class="vv-ref-main">
+                    <div class="vv-ref-bar-ico"><i class="fa-regular fa-shield-check" aria-hidden="true"></i></div>
+                    <div>
+                      <strong>On-Time Delivery</strong>
+                      <span>Stage-wise milestones &amp; clear estimates</span>
+                    </div>
+                  </div>
+                </a>
               </div>
-              <div class="vv-ref-main">
-                <div class="vv-ref-bar-ico"><i class="fa-regular fa-shield-check" aria-hidden="true"></i></div>
-                <div>
-                  <strong>On-Time Delivery</strong>
-                  <span>Stage-wise milestones &amp; clear estimates</span>
-                </div>
-              </div>
-            </a>
 
-            <a href="registration.html" class="vv-ref-bar-item">
-              <div class="vv-ref-top">
-                <span class="vv-ref-tag">03 / CREDIBILITY</span>
-                <i class="fa-solid fa-arrow-up-right vv-ref-arrow" aria-hidden="true"></i>
+              <div class="swiper-slide">
+                <a href="registration.html" class="vv-ref-bar-item">
+                  <div class="vv-ref-top">
+                    <span class="vv-ref-tag">03 / CREDIBILITY</span>
+                    <i class="fa-solid fa-arrow-up-right vv-ref-arrow" aria-hidden="true"></i>
+                  </div>
+                  <div class="vv-ref-main">
+                    <div class="vv-ref-bar-ico"><i class="fa-regular fa-users" aria-hidden="true"></i></div>
+                    <div>
+                      <strong>Trusted &amp; Verified</strong>
+                      <span>GST, Trade License &amp; RERA clarity</span>
+                    </div>
+                  </div>
+                </a>
               </div>
-              <div class="vv-ref-main">
-                <div class="vv-ref-bar-ico"><i class="fa-regular fa-users" aria-hidden="true"></i></div>
-                <div>
-                  <strong>Trusted &amp; Verified</strong>
-                  <span>GST, Trade License &amp; RERA clarity</span>
-                </div>
-              </div>
-            </a>
 
-            <a href="land-for-sale.html" class="vv-ref-bar-item">
-              <div class="vv-ref-top">
-                <span class="vv-ref-tag">04 / INVENTORY</span>
-                <i class="fa-solid fa-arrow-up-right vv-ref-arrow" aria-hidden="true"></i>
+              <div class="swiper-slide">
+                <a href="land-for-sale.html" class="vv-ref-bar-item">
+                  <div class="vv-ref-top">
+                    <span class="vv-ref-tag">04 / INVENTORY</span>
+                    <i class="fa-solid fa-arrow-up-right vv-ref-arrow" aria-hidden="true"></i>
+                  </div>
+                  <div class="vv-ref-main">
+                    <div class="vv-ref-bar-ico"><i class="fa-regular fa-location-dot" aria-hidden="true"></i></div>
+                    <div>
+                      <strong>Prime Locations</strong>
+                      <span>Plots, farmland &amp; farmhouses in Bhagalpur</span>
+                    </div>
+                  </div>
+                </a>
               </div>
-              <div class="vv-ref-main">
-                <div class="vv-ref-bar-ico"><i class="fa-regular fa-location-dot" aria-hidden="true"></i></div>
-                <div>
-                  <strong>Prime Locations</strong>
-                  <span>Plots, farmland &amp; farmhouses in Bhagalpur</span>
-                </div>
-              </div>
-            </a>
+            </div>
           </div>
         </div>
       </section>
 
-      <!-- About Us Section (Right After Trust Strip) -->
+      <!-- About Us Section -->
       <section class="vv-home-about">
         <div class="container">
-          <div class="row align-items-center g-5">
+          <div class="row align-items-stretch g-5">
             <div class="col-lg-6">
               <div class="vv-about-media">
                 <div class="vv-about-wire" aria-hidden="true"></div>
@@ -317,39 +343,49 @@
               All Services <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
             </a>
           </div>
-          <div class="vv-srv-grid">
-            <a href="we-build.html" class="vv-srv-card">
-              <div class="vv-srv-meta"><span>01</span><i class="fa-solid fa-arrow-up-right" aria-hidden="true"></i></div>
-              <div class="vv-srv-top">
-                <div class="vv-srv-ico"><img src="assets/img/icon/service-icon-1.png" alt="Building Construction"></div>
-                <h3 class="title">Building <br> Construction</h3>
+          <div class="swiper vv-srv-swiper">
+            <div class="swiper-wrapper vv-srv-grid">
+              <div class="swiper-slide">
+                <a href="we-build.html" class="vv-srv-card">
+                  <div class="vv-srv-meta"><span>01</span><i class="fa-solid fa-arrow-up-right" aria-hidden="true"></i></div>
+                  <div class="vv-srv-top">
+                    <div class="vv-srv-ico"><i class="fa-solid fa-building" aria-hidden="true"></i></div>
+                    <h3 class="title">Building <br> Construction</h3>
+                  </div>
+                  <p>Residential houses, villas, commercial complexes, institutional works, plus interior and exterior finishing.</p>
+                </a>
               </div>
-              <p>Residential houses, villas, commercial complexes, institutional works, plus interior and exterior finishing.</p>
-            </a>
-            <a href="service-details.html?service=planning" class="vv-srv-card">
-              <div class="vv-srv-meta"><span>02</span><i class="fa-solid fa-arrow-up-right" aria-hidden="true"></i></div>
-              <div class="vv-srv-top">
-                <div class="vv-srv-ico"><img src="assets/img/icon/service-icon-2.png" alt="Planning & Estimation"></div>
-                <h3 class="title">Planning &amp; <br> Estimation</h3>
+              <div class="swiper-slide">
+                <a href="service-details.html?service=planning" class="vv-srv-card">
+                  <div class="vv-srv-meta"><span>02</span><i class="fa-solid fa-arrow-up-right" aria-hidden="true"></i></div>
+                  <div class="vv-srv-top">
+                    <div class="vv-srv-ico"><i class="fa-solid fa-compass-drafting" aria-hidden="true"></i></div>
+                    <h3 class="title">Planning &amp; <br> Estimation</h3>
+                  </div>
+                  <p>Building planning, design coordination, BOQ quantity estimation, and cost planning before execution begins.</p>
+                </a>
               </div>
-              <p>Building planning, design coordination, BOQ quantity estimation, and cost planning before execution begins.</p>
-            </a>
-            <a href="service-details.html?service=materials" class="vv-srv-card">
-              <div class="vv-srv-meta"><span>03</span><i class="fa-solid fa-arrow-up-right" aria-hidden="true"></i></div>
-              <div class="vv-srv-top">
-                <div class="vv-srv-ico"><img src="assets/img/icon/service-icon-3.png" alt="Construction Materials"></div>
-                <h3 class="title">Construction <br> Materials</h3>
+              <div class="swiper-slide">
+                <a href="service-details.html?service=materials" class="vv-srv-card">
+                  <div class="vv-srv-meta"><span>03</span><i class="fa-solid fa-arrow-up-right" aria-hidden="true"></i></div>
+                  <div class="vv-srv-top">
+                    <div class="vv-srv-ico"><i class="fa-solid fa-cubes" aria-hidden="true"></i></div>
+                    <h3 class="title">Construction <br> Materials</h3>
+                  </div>
+                  <p>Reliable supply of cement, steel, aggregates, and procurement support with transparent site-delivery quotations.</p>
+                </a>
               </div>
-              <p>Reliable supply of cement, steel, aggregates, and procurement support with transparent site-delivery quotations.</p>
-            </a>
-            <a href="land-for-sale.html" class="vv-srv-card">
-              <div class="vv-srv-meta"><span>04</span><i class="fa-solid fa-arrow-up-right" aria-hidden="true"></i></div>
-              <div class="vv-srv-top">
-                <div class="vv-srv-ico"><img src="assets/img/icon/service-icon-4.png" alt="Land and Farmhouse"></div>
-                <h3 class="title">Plots, Farmland <br> &amp; Farmhouse</h3>
+              <div class="swiper-slide">
+                <a href="land-for-sale.html" class="vv-srv-card">
+                  <div class="vv-srv-meta"><span>04</span><i class="fa-solid fa-arrow-up-right" aria-hidden="true"></i></div>
+                  <div class="vv-srv-top">
+                    <div class="vv-srv-ico"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i></div>
+                    <h3 class="title">Plots, Farmland <br> &amp; Farmhouse</h3>
+                  </div>
+                  <p>Separate, clear channels for Residential &amp; Commercial Plots, Agricultural Farmland, and Ready/Custom Farmhouses.</p>
+                </a>
               </div>
-              <p>Separate, clear channels for Residential &amp; Commercial Plots, Agricultural Farmland, and Ready/Custom Farmhouses.</p>
-            </a>
+            </div>
           </div>
         </div>
       </section>
@@ -410,228 +446,441 @@
             </div>
           </div>
 
-          <div class="row g-4" id="vv-home-inventory"></div>
+          <div class="swiper vv-inv-swiper">
+            <div class="swiper-wrapper row g-4" id="vv-home-inventory"></div>
+          </div>
         </div>
       </section>
       <!-- ./ vv-inventory-section -->
 
-      <!-- Interactive 01-06 Business Divisions Showcase (Antra Feature Section) -->
-      <section class="feature-section pt-70 pb-70 overflow-hidden tl-bg-color fade-wrapper">
-        <div class="container container-2">
-          <div class="row section-heading-wrap fade-top feature-top">
-            <div class="shape"><img src="assets/img/shapes/section-heading.png" alt="shape"></div>
-            <div class="col-lg-4 col-md-12">
-              <div class="section-heading mb-0">
-                <h4 class="sub-heading" data-text-animation="fade-in-right" data-split="char" data-duration="0.9" data-stagger="0.03">Business Divisions</h4>
+      <!-- 05. Registration & Verification Credentials (Proposal Page 6 & 8) -->
+      <section class="vv-credentials-band">
+        <div class="container">
+          <div class="row align-items-end g-4 mb-4">
+            <div class="col-lg-7">
+              <div class="vv-about-eyebrow mb-2">
+                <span class="vv-about-line"></span>
+                <span>05 / VERIFIED CREDENTIALS</span>
               </div>
+              <h2 class="vv-cred-title">Transparent Compliance &amp; <span>Document Clarity</span></h2>
             </div>
-            <div class="col-lg-8 col-md-12">
-              <div class="section-heading section-heading-2 mb-0">
-                <h2 class="section-title cursor-effect title-2">Explore our <span>six dedicated <br> construction &amp; property</span> verticals</h2>
-                <p class="mb-0">We keep Construction Services (We Build), Proof of Work (Our Work), Land for Sale, Farmland, and Farmhouse completely distinct for total clarity.</p>
+            <div class="col-lg-5 text-lg-end">
+              <a href="registration.html" class="vv-cred-btn">
+                View Registration Details <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="swiper vv-cred-swiper">
+            <div class="swiper-wrapper vv-cred-grid">
+              <div class="swiper-slide">
+                <div class="vv-cred-item">
+                  <span class="vv-cred-num">01</span>
+                  <i class="fa-regular fa-building vv-cred-ico" aria-hidden="true"></i>
+                  <h3>Firm Registration</h3>
+                  <p>Registered construction &amp; developer entity operating in Bhagalpur, Bihar.</p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="vv-cred-item">
+                  <span class="vv-cred-num">02</span>
+                  <i class="fa-regular fa-file-invoice vv-cred-ico" aria-hidden="true"></i>
+                  <h3>GST Registration</h3>
+                  <p>Compliant billing for building contracts and construction material supply.</p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="vv-cred-item">
+                  <span class="vv-cred-num">03</span>
+                  <i class="fa-regular fa-id-card vv-cred-ico" aria-hidden="true"></i>
+                  <h3>Trade License</h3>
+                  <p>Approved municipal trade authorization for local civil &amp; property operations.</p>
+                </div>
+              </div>
+              <div class="swiper-slide">
+                <div class="vv-cred-item">
+                  <span class="vv-cred-num">04</span>
+                  <i class="fa-regular fa-scale-balanced vv-cred-ico" aria-hidden="true"></i>
+                  <h3>Applicable RERA</h3>
+                  <p>Project-specific RERA applicability and title verification before purchase.</p>
+                </div>
               </div>
             </div>
           </div>
-          <div class="row fade-top">
-            <div class="col-lg-6">
-              <div class="feature-item-imgs">
-                <div class="feature-img">
-                  <img src="assets/img/service/feature-img-1.png" alt="Building Construction">
-                  <div class="img-content">
-                    <p>Residential houses, villas, commercial buildings, government/institutional works, and interior/exterior execution.</p>
+
+          <div class="vv-cred-note">
+            <i class="fa-solid fa-shield-check" aria-hidden="true"></i>
+            <span><strong>Buyer Assurance:</strong> Price, title, boundaries, and availability (Available / Reserved / Sold) are verified prior to purchase.</span>
+          </div>
+        </div>
+      </section>
+      <!-- ./ vv-credentials-band -->
+
+      <!-- WE BUILD vs OUR WORK & Material Supply Quick-Quote (Proposal Page 4 & 5) -->
+      <section class="vv-clarity-section">
+        <div class="container">
+          <div class="row g-4 align-items-stretch">
+            <div class="col-lg-7">
+              <div class="vv-clarity-box">
+                <div class="vv-about-eyebrow mb-2">
+                  <span class="vv-about-line"></span>
+                  <span>CLEAR STRUCTURE</span>
+                </div>
+                <h2 class="h3 mb-3">Why We Separate <span>We Build</span> &amp; <span>Our Work</span></h2>
+                <div class="row g-3 mt-1">
+                  <div class="col-sm-6">
+                    <div class="vv-clarity-card is-build">
+                      <span class="vv-cc-tag">WE BUILD</span>
+                      <h3>Services &amp; Capabilities</h3>
+                      <p>Residential, commercial, institutional builds, interior/exterior work, planning &amp; material supply.</p>
+                      <a href="we-build.html">Explore 7 Services &rarr;</a>
+                    </div>
+                  </div>
+                  <div class="col-sm-6">
+                    <div class="vv-clarity-card is-work">
+                      <span class="vv-cc-tag">OUR WORK</span>
+                      <h3>Completed &amp; Ongoing</h3>
+                      <p>Real projects delivered on site with location, scope, highlights, and progress status.</p>
+                      <a href="our-work.html">View Real Projects &rarr;</a>
+                    </div>
                   </div>
                 </div>
               </div>
             </div>
-            <div class="col-lg-6">
-              <div class="feature-item-list feature-item-list-1">
-                <div class="feature-item" data-img="assets/img/service/feature-img-1.png" data-text="Residential houses, villas, commercial buildings, government/institutional works, and interior/exterior execution.">
-                  <span class="number">01</span>
-                  <h3 class="title"><a href="we-build.html">Building Construction (We Build)</a></h3>
-                  <a href="we-build.html" class="arrow"><i class="fa-regular fa-arrow-right"></i></a>
+
+            <div class="col-lg-5">
+              <div class="vv-material-box">
+                <span class="vv-mat-eyebrow">CONSTRUCTION MATERIAL SUPPLY</span>
+                <h3>Need Cement, Steel or Aggregates on Site?</h3>
+                <p>Share your material list, quantity, and Bhagalpur delivery location for a quick quotation.</p>
+                <div class="vv-mat-tags">
+                  <span>Cement</span>
+                  <span>TMT Steel</span>
+                  <span>Sand</span>
+                  <span>Aggregates</span>
+                  <span>Bricks &amp; Blocks</span>
                 </div>
-                <div class="feature-item" data-img="assets/img/service/feature-img-2.png" data-text="Building planning, layout coordination, quantity estimation, and cost planning services.">
-                  <span class="number">02</span>
-                  <h3 class="title"><a href="service-details.html?service=planning">Building Planning &amp; Estimation</a></h3>
-                  <a href="service-details.html?service=planning" class="arrow"><i class="fa-regular fa-arrow-right"></i></a>
+                <button type="button" class="vv-mat-btn" data-vv-enquire="Construction Material Quotation">
+                  Request Material Quote <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ./ vv-clarity-section -->
+
+      <!-- Site Gallery & Video Showcase Section (Above Client Stories) -->
+      <section class="vv-home-gallery">
+        <div class="container">
+          <div class="d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+            <div>
+              <div class="vv-about-eyebrow mb-2">
+                <span class="vv-about-line"></span>
+                <span>SITE GALLERY &amp; VIDEOS</span>
+              </div>
+              <h2 class="vv-about-title mb-0">Execution &amp; <span>Site Walkthroughs</span></h2>
+            </div>
+            <div class="vv-gal-controls">
+              <div class="vv-gal-filters" id="vv-gal-filters" role="tablist" aria-label="Gallery media filter">
+                <button type="button" class="vv-gal-tab is-active" data-gal-filter="all">All</button>
+                <button type="button" class="vv-gal-tab" data-gal-filter="photo">Photos</button>
+                <button type="button" class="vv-gal-tab" data-gal-filter="video">Videos</button>
+              </div>
+              <a href="gallery.html" class="vv-about-btn">
+                Full Gallery <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+          <div class="vv-theater">
+            <!-- Left Main Stage -->
+            <div class="vv-theater-stage">
+              <div class="vv-theater-screen" id="vv-theater-screen">
+                <img id="vv-stage-img" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85" alt="Tilkamanjhi G+2 Villa Site Walkthrough">
+                <video id="vv-stage-video" controls playsinline hidden></video>
+                <span class="vv-stage-badge is-video" id="vv-stage-badge"><i class="fa-solid fa-video" aria-hidden="true"></i> VIDEO WALKTHROUGH &bull; 01:45</span>
+                <button type="button" class="vv-stage-play" id="vv-stage-play" data-active-video="https://assets.mixkit.co/videos/preview/mixkit-modern-luxury-house-with-a-pool-at-dusk-42831-large.mp4" aria-label="Play walkthrough video">
+                  <i class="fa-solid fa-play" aria-hidden="true"></i>
+                  <span>Play Walkthrough</span>
+                </button>
+              </div>
+              <div class="vv-theater-bar">
+                <div>
+                  <span id="vv-stage-cat">RESIDENTIAL EXECUTION &bull; TILKAMANJHI</span>
+                  <h3 id="vv-stage-title">Tilkamanjhi G+2 Villa — Construction &amp; Exterior Tour</h3>
                 </div>
-                <div class="feature-item" data-img="assets/img/service/feature-img-3.png" data-text="Supply of construction materials and procurement support with transparent site-delivery quotes.">
-                  <span class="number">03</span>
-                  <h3 class="title"><a href="service-details.html?service=materials">Construction Material Supply</a></h3>
-                  <a href="service-details.html?service=materials" class="arrow"><i class="fa-regular fa-arrow-right"></i></a>
+                <div class="vv-theater-arrows">
+                  <button type="button" id="vv-stage-prev" aria-label="Previous media"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+                  <button type="button" id="vv-stage-next" aria-label="Next media"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
                 </div>
-                <div class="feature-item" data-img="assets/img/service/feature-img-4.png" data-text="Residential &amp; Commercial Plots with Plot ID, dimensions, road width, and live availability.">
-                  <span class="number">04</span>
-                  <h3 class="title"><a href="land-for-sale.html">Land for Sale (Residential &amp; Commercial)</a></h3>
-                  <a href="land-for-sale.html" class="arrow"><i class="fa-regular fa-arrow-right"></i></a>
+              </div>
+            </div>
+
+            <!-- Right Interactive Playlist -->
+            <div class="vv-theater-list" id="vv-theater-list">
+              <button type="button" class="vv-playlist-item is-active" data-gal-type="video" data-title="Tilkamanjhi G+2 Villa — Construction &amp; Exterior Tour" data-cat="RESIDENTIAL EXECUTION &bull; TILKAMANJHI" data-badge="VIDEO WALKTHROUGH &bull; 01:45" data-img="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1400&q=85" data-video="https://assets.mixkit.co/videos/preview/mixkit-modern-luxury-house-with-a-pool-at-dusk-42831-large.mp4">
+                <span class="vv-pl-thumb">
+                  <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=400&q=80" alt="">
+                  <i class="fa-solid fa-play" aria-hidden="true"></i>
+                </span>
+                <span class="vv-pl-info">
+                  <small>VIDEO &bull; 01:45</small>
+                  <strong>Tilkamanjhi G+2 Villa</strong>
+                  <span>Residential Construction</span>
+                </span>
+              </button>
+
+              <button type="button" class="vv-playlist-item" data-gal-type="photo" data-title="Zero Mile Commercial Complex — Structural Elevation" data-cat="COMMERCIAL PROJECT &bull; ZERO MILE" data-badge="SITE PHOTO" data-img="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=85" data-video="">
+                <span class="vv-pl-thumb">
+                  <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=400&q=80" alt="">
+                </span>
+                <span class="vv-pl-info">
+                  <small>PHOTO &bull; COMMERCIAL</small>
+                  <strong>Zero Mile Complex</strong>
+                  <span>Commercial Execution</span>
+                </span>
+              </button>
+
+              <button type="button" class="vv-playlist-item" data-gal-type="video" data-title="Sabour Weekend Farmhouse — Drone &amp; Plot Tour" data-cat="FARMHOUSE ESTATE &bull; SABOUR" data-badge="VIDEO REEL &bull; 01:10" data-img="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1400&q=85" data-video="https://assets.mixkit.co/videos/preview/mixkit-aerial-view-of-a-large-country-house-42830-large.mp4">
+                <span class="vv-pl-thumb">
+                  <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=400&q=80" alt="">
+                  <i class="fa-solid fa-play" aria-hidden="true"></i>
+                </span>
+                <span class="vv-pl-info">
+                  <small>VIDEO &bull; 01:10</small>
+                  <strong>Sabour Farmhouse Tour</strong>
+                  <span>Farmhouse &amp; Plot</span>
+                </span>
+              </button>
+
+              <button type="button" class="vv-playlist-item" data-gal-type="photo" data-title="Modern Living Space — Custom Interior Finishing" data-cat="INTERIOR WORK &bull; BHAGALPUR" data-badge="SITE PHOTO" data-img="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=1400&q=85" data-video="">
+                <span class="vv-pl-thumb">
+                  <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=400&q=80" alt="">
+                </span>
+                <span class="vv-pl-info">
+                  <small>PHOTO &bull; INTERIOR</small>
+                  <strong>Modern Living Space</strong>
+                  <span>Turnkey Interiors</span>
+                </span>
+              </button>
+
+              <button type="button" class="vv-playlist-item" data-gal-type="photo" data-title="Kahalgaon Green Parcel — Verified Agricultural Land" data-cat="FARMLAND &bull; KAHALGAON" data-badge="SITE PHOTO" data-img="https://images.unsplash.com/photo-1500076656116-558758c991c1?auto=format&fit=crop&w=1400&q=85" data-video="">
+                <span class="vv-pl-thumb">
+                  <img src="https://images.unsplash.com/photo-1500076656116-558758c991c1?auto=format&fit=crop&w=400&q=80" alt="">
+                </span>
+                <span class="vv-pl-info">
+                  <small>PHOTO &bull; FARMLAND</small>
+                  <strong>Kahalgaon Green Parcel</strong>
+                  <span>Verified Boundary</span>
+                </span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- ./ vv-home-gallery -->
+
+      <!-- Client Stories (Above FAQ & Insights) -->
+      <section class="vv-testimonials-section">
+        <div class="container">
+          <div class="vv-testi-toprow">
+            <div>
+              <div class="vv-about-eyebrow mb-2">
+                <span class="vv-about-line"></span>
+                <span>CLIENT STORIES</span>
+              </div>
+              <h2 class="vv-about-title vv-testi-heading mb-0">What Our <span>Clients</span> Say</h2>
+            </div>
+            <div class="vv-testi-controls">
+              <div class="vv-testi-rating-pill">
+                <strong>4.9</strong>
+                <span><i class="fa-solid fa-star" aria-hidden="true"></i> Verified Clients</span>
+              </div>
+              <div class="vv-testi-nav">
+                <button type="button" class="vv-testi-btn vv-testi-prev" aria-label="Previous testimonial"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i></button>
+                <button type="button" class="vv-testi-btn vv-testi-next" aria-label="Next testimonial"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></button>
+              </div>
+            </div>
+          </div>
+
+          <div class="swiper vv-testi-swiper">
+            <div class="swiper-wrapper">
+              <div class="swiper-slide">
+                <div class="vv-ed-slide">
+                  <div class="vv-ed-quote-col">
+                    <div class="vv-ed-meta">
+                      <span class="vv-ed-badge">G+2 RESIDENTIAL &bull; TILKAMANJHI</span>
+                      <span class="vv-ed-outcome">On-Time Handover</span>
+                    </div>
+                    <blockquote class="vv-ed-quote">
+                      &ldquo;Clear BOQ estimation, timely site updates, and zero hidden surprises during our G+2 residential construction in Tilkamanjhi.&rdquo;
+                    </blockquote>
+                  </div>
+                  <div class="vv-ed-thumb">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=800&q=85" alt="Residential construction in Tilkamanjhi">
+                  </div>
                 </div>
-                <div class="feature-item" data-img="assets/img/service/feature-img-5.png" data-text="Agricultural farmland listings with acreage, road access, and water/electricity details.">
-                  <span class="number">05</span>
-                  <h3 class="title"><a href="farmland.html">Farmland (Agricultural Listings)</a></h3>
-                  <a href="farmland.html" class="arrow"><i class="fa-regular fa-arrow-right"></i></a>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="vv-ed-slide">
+                  <div class="vv-ed-quote-col">
+                    <div class="vv-ed-meta">
+                      <span class="vv-ed-badge">COMMERCIAL PLOT &bull; ZERO MILE</span>
+                      <span class="vv-ed-outcome">Title Verified</span>
+                    </div>
+                    <blockquote class="vv-ed-quote">
+                      &ldquo;Transparent Plot ID details and smooth site-visit coordination helped us finalize our commercial plot with complete peace of mind.&rdquo;
+                    </blockquote>
+                  </div>
+                  <div class="vv-ed-thumb">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=800&q=85" alt="Commercial plot near Zero Mile">
+                  </div>
                 </div>
-                <div class="feature-item" data-img="assets/img/service/service-img-1.png" data-text="Ready farmhouse properties for sale and custom farmhouse development land &amp; build services.">
-                  <span class="number">06</span>
-                  <h3 class="title"><a href="farmhouse.html">Farmhouse Properties &amp; Projects</a></h3>
-                  <a href="farmhouse.html" class="arrow"><i class="fa-regular fa-arrow-right"></i></a>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="vv-ed-slide">
+                  <div class="vv-ed-quote-col">
+                    <div class="vv-ed-meta">
+                      <span class="vv-ed-badge">FARMHOUSE &bull; SABOUR</span>
+                      <span class="vv-ed-outcome">Clean Documentation</span>
+                    </div>
+                    <blockquote class="vv-ed-quote">
+                      &ldquo;Verified boundary measurements, road access clarity, and smooth documentation made our Sabour farmhouse purchase effortless.&rdquo;
+                    </blockquote>
+                  </div>
+                  <div class="vv-ed-thumb">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=85" alt="Weekend farmhouse in Sabour">
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="vv-ed-slide">
+                  <div class="vv-ed-quote-col">
+                    <div class="vv-ed-meta">
+                      <span class="vv-ed-badge">FARMLAND &bull; KAHALGAON</span>
+                      <span class="vv-ed-outcome">Boundary Checked</span>
+                    </div>
+                    <blockquote class="vv-ed-quote">
+                      &ldquo;Clear agricultural plot boundaries, fertile soil inspection, and hassle-free title verification before closing the deal.&rdquo;
+                    </blockquote>
+                  </div>
+                  <div class="vv-ed-thumb">
+                    <img src="https://images.unsplash.com/photo-1500076656116-558758c991c1?auto=format&fit=crop&w=800&q=85" alt="Agricultural farmland in Kahalgaon">
+                  </div>
+                </div>
+              </div>
+
+              <div class="swiper-slide">
+                <div class="vv-ed-slide">
+                  <div class="vv-ed-quote-col">
+                    <div class="vv-ed-meta">
+                      <span class="vv-ed-badge">INTERIOR WORK &bull; BHAGALPUR</span>
+                      <span class="vv-ed-outcome">Transparent Billing</span>
+                    </div>
+                    <blockquote class="vv-ed-quote">
+                      &ldquo;On-time interior finishing and transparent material billing made our family home handover completely stress-free.&rdquo;
+                    </blockquote>
+                  </div>
+                  <div class="vv-ed-thumb">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=85" alt="Interior work in Bhagalpur">
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="vv-ed-tabs" id="vv-testi-roster" role="tablist" aria-label="Client stories">
+            <button type="button" class="vv-ed-tab is-active" data-slide="0" role="tab" aria-selected="true">
+              <span class="vv-ed-tab-av">RK</span>
+              <span><strong>Rajesh Kumar</strong><small>Tilkamanjhi</small></span>
+            </button>
+            <button type="button" class="vv-ed-tab" data-slide="1" role="tab" aria-selected="false">
+              <span class="vv-ed-tab-av">AV</span>
+              <span><strong>Anand Verma</strong><small>Zero Mile</small></span>
+            </button>
+            <button type="button" class="vv-ed-tab" data-slide="2" role="tab" aria-selected="false">
+              <span class="vv-ed-tab-av">SS</span>
+              <span><strong>Suman Singh</strong><small>Sabour</small></span>
+            </button>
+            <button type="button" class="vv-ed-tab" data-slide="3" role="tab" aria-selected="false">
+              <span class="vv-ed-tab-av">PJ</span>
+              <span><strong>Prakash Jha</strong><small>Kahalgaon</small></span>
+            </button>
+            <button type="button" class="vv-ed-tab" data-slide="4" role="tab" aria-selected="false">
+              <span class="vv-ed-tab-av">NK</span>
+              <span><strong>Neha Kumari</strong><small>Bhagalpur</small></span>
+            </button>
+          </div>
+        </div>
+      </section>
+      <!-- ./ vv-testimonials-section -->
+
+      <!-- Dedicated FAQ & Insights Section -->
+      <section class="vv-faq-section">
+        <div class="container">
+          <div class="row g-5 align-items-start">
+            <div class="col-lg-4">
+              <div class="vv-about-eyebrow mb-2">
+                <span class="vv-about-line"></span>
+                <span>FAQ &amp; INSIGHTS</span>
+              </div>
+              <h2 class="vv-about-title mb-3">Common <span>Questions</span></h2>
+              <p class="vv-faq-lead">Clear answers on our construction workflow, BOQ estimates, material supply, and Plot ID verification.</p>
+              <a href="faq.html" class="vv-about-link">View All FAQs &rarr;</a>
+            </div>
+
+            <div class="col-lg-8">
+              <div class="accordion vv-home-acc" id="vvHomeFaq">
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#hfaq1">
+                      How does your construction workflow start from enquiry?
+                    </button>
+                  </h3>
+                  <div id="hfaq1" class="accordion-collapse collapse show" data-bs-parent="#vvHomeFaq">
+                    <div class="accordion-body">We follow a structured 4-step process: Direct Enquiry &rarr; Site Discussion &rarr; BOQ Estimate &amp; Planning &rarr; Supervised Execution or Material Supply.</div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hfaq2">
+                      Why are Land for Sale, Farmland, and Farmhouse kept separate?
+                    </button>
+                  </h3>
+                  <div id="hfaq2" class="accordion-collapse collapse" data-bs-parent="#vvHomeFaq">
+                    <div class="accordion-body">Each property type has different measurements, road access, utility details, and verification steps. Keeping them separate avoids confusion for buyers.</div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hfaq3">
+                      Can I request construction materials without a full building contract?
+                    </button>
+                  </h3>
+                  <div id="hfaq3" class="accordion-collapse collapse" data-bs-parent="#vvHomeFaq">
+                    <div class="accordion-body">Yes, under Construction Material Supply we provide standalone quotations and scheduled delivery of cement, TMT steel, and aggregates in Bhagalpur.</div>
+                  </div>
+                </div>
+                <div class="accordion-item">
+                  <h3 class="accordion-header">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#hfaq4">
+                      How are Plot IDs and property documents verified?
+                    </button>
+                  </h3>
+                  <div id="hfaq4" class="accordion-collapse collapse" data-bs-parent="#vvHomeFaq">
+                    <div class="accordion-body">Always share the relevant Plot ID when enquiring. Price, title, boundaries, and availability are verified prior to any purchase commitment.</div>
+                  </div>
                 </div>
               </div>
             </div>
           </div>
         </div>
       </section>
-      <!-- ./ feature-section -->
-
-      <!-- Counter Section (Antra Odometer Counters) -->
-      <section class="counter-section counter-1">
-        <div class="counter-text"><span>vinayak</span></div>
-        <div class="counter-element scroll-area"><img class="scroll-img" src="assets/img/images/counter-img-1.png" alt="counter"></div>
-        <div class="container container-2">
-          <div class="row gy-5 fade-wrapper">
-            <div class="col-lg-3 col-md-6 fade-top">
-              <div class="counter-item">
-                <h3 class="title"><span class="odometer" data-count="7">0</span><span class="icon">+</span></h3>
-                <h4 class="sub-title">Specialized Services</h4>
-                <p>From residential &amp; commercial <br> builds to material supply</p>
-              </div>
-            </div>
-            <div class="col-lg-3 col-md-6 fade-top">
-              <div class="counter-item">
-                <h3 class="title"><span class="odometer" data-count="3">0</span></h3>
-                <h4 class="sub-title">Property Channels</h4>
-                <p>Land for Sale, Farmland &amp; <br> Farmhouse kept distinct</p>
-              </div>
-            </div>
-            <div class="col-lg-3 col-md-6 fade-top">
-              <div class="counter-item">
-                <h3 class="title"><span class="odometer" data-count="4">0</span></h3>
-                <h4 class="sub-title">Step Execution Flow</h4>
-                <p>Enquiry, Site Discussion, <br> Estimate &amp; Delivery</p>
-              </div>
-            </div>
-            <div class="col-lg-3 col-md-6 fade-top">
-              <div class="counter-item">
-                <h3 class="title"><span class="odometer" data-count="100">0</span><span class="icon">%</span></h3>
-                <h4 class="sub-title">Verified Focus</h4>
-                <p>Clear Plot IDs, GST, Trade <br> License &amp; RERA transparency</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- ./ counter-section -->
-
-      <!-- Process Section (Antra 4-Step Process) -->
-      <section class="process-section overflow-hidden fade-wrapper">
-        <div class="bg-shape" data-background="assets/img/shapes/process-shape-1.png"></div>
-        <div class="container container-2">
-          <div class="heading-space align-items-end">
-            <div class="section-heading mb-0">
-              <h4 class="sub-heading" data-text-animation="fade-in-right" data-split="char" data-duration="0.9" data-stagger="0.03">How We Work</h4>
-              <h2 class="section-title cursor-effect title-2">Clear <span>4-Step Process</span> <br> from Enquiry to <br> Handover.</h2>
-            </div>
-            <div class="process-desc">
-              <p class="mb-0">Whether you are planning a new building, <br> requesting construction materials, or inspecting <br> a plot in Bhagalpur, our workflow keeps every <br> stage transparent.</p>
-            </div>
-          </div>
-          <div class="row gy-xl-0 gy-4 process-wrap fade-wrapper">
-            <div class="col-xl-3 col-lg-6 col-md-6">
-              <div class="process-item fade-top">
-                <div class="process-thumb"><img src="assets/img/images/process-img-1.png" alt="Enquiry"></div>
-                <div class="process-content">
-                  <h3 class="title"><span>01</span>. Direct Enquiry</h3>
-                  <p>Share your service need or <br> Plot / Property ID via call, <br> WhatsApp, or form.</p>
-                </div>
-                <span class="number">01</span>
-              </div>
-            </div>
-            <div class="col-xl-3 col-lg-6 col-md-6">
-              <div class="process-item fade-top">
-                <div class="process-thumb"><img src="assets/img/images/process-img-2.png" alt="Site Discussion"></div>
-                <div class="process-content">
-                  <h3 class="title"><span>02</span>. Site Discussion</h3>
-                  <p>On-site inspection, boundary <br> &amp; access review, and <br> requirement alignment.</p>
-                </div>
-                <span class="number">02</span>
-              </div>
-            </div>
-            <div class="col-xl-3 col-lg-6 col-md-6">
-              <div class="process-item fade-top">
-                <div class="process-thumb"><img src="assets/img/images/process-img-3.png" alt="Estimate & Planning"></div>
-                <div class="process-content">
-                  <h3 class="title"><span>03</span>. Estimate &amp; Plan</h3>
-                  <p>Clear quantity estimation, <br> drawings coordination, and <br> milestone schedule.</p>
-                </div>
-                <span class="number">03</span>
-              </div>
-            </div>
-            <div class="col-xl-3 col-lg-6 col-md-6">
-              <div class="process-item fade-top">
-                <div class="process-thumb"><img src="assets/img/images/process-img-4.png" alt="Execution"></div>
-                <div class="process-content">
-                  <h3 class="title"><span>04</span>. Execution &amp; Supply</h3>
-                  <p>Supervised construction, <br> material delivery, and <br> timely handover.</p>
-                </div>
-                <span class="number">04</span>
-              </div>
-            </div>
-          </div>
-          <div class="process-text">
-            <h5 class="bottom-text">Ready to discuss your project or plot? <a href="contact.html" data-vv-enquire="Site Visit / Estimate Request">Request a Site Visit today</a></h5>
-          </div>
-        </div>
-      </section>
-      <!-- ./ process-section -->
-
-      <!-- Our Work Carousel (Exact Antra Project Section) -->
-      <section class="project-section pt-70 tl-bg-color fade-wrapper">
-        <div class="bg-shape" data-background="assets/img/shapes/project-shape-1.png"></div>
-        <div class="project-text"><span>Our Work</span></div>
-        <div class="container container-2">
-          <div class="row section-heading-wrap fade-top">
-            <div class="shape"><img src="assets/img/shapes/section-heading.png" alt="shape"></div>
-            <div class="col-lg-4 col-md-12">
-              <div class="section-heading mb-0">
-                <h4 class="sub-heading" data-text-animation="fade-in-right" data-split="char" data-duration="0.9" data-stagger="0.03">Our Work</h4>
-              </div>
-            </div>
-            <div class="col-lg-8 col-md-12">
-              <div class="section-heading section-heading-2 mb-0">
-                <h2 class="section-title cursor-effect title-2">Completed &amp; <span>ongoing projects <br> that prove</span> our craft</h2>
-                <p class="mb-0">WE BUILD explains what we offer; OUR WORK proves those capabilities through real residential, commercial, and institutional projects.</p>
-              </div>
-            </div>
-          </div>
-          <div class="project-carousel swiper fade-top">
-            <div class="swiper-wrapper" id="vv-antra-projects-swiper"></div>
-          </div>
-        </div>
-        <div class="project-house-img">
-          <img src="assets/img/images/project-house.png" alt="Architectural house">
-        </div>
-      </section>
-      <!-- ./ project-section -->
-
-      <!-- Dual-Direction Scrolling Gallery (Exact Antra Gallary Section) -->
-      <div class="gallary-section overflow-hidden">
-        <div class="gallary-text"><span>gallery</span></div>
-        <div class="gallary-wrap wrap-1">
-          <div class="gallery-scroll-wrap">
-            <div class="gallary-scroll-item"><a href="assets/img/project/project-img-6.png" class="venobox" data-gall="gallary1"><img src="assets/img/project/project-img-6.png" alt="Site photo"></a></div>
-            <div class="gallary-scroll-item"><a href="assets/img/project/project-img-7.png" class="venobox" data-gall="gallary1"><img src="assets/img/project/project-img-7.png" alt="Site photo"></a></div>
-            <div class="gallary-scroll-item"><a href="assets/img/project/project-img-8.png" class="venobox" data-gall="gallary1"><img src="assets/img/project/project-img-8.png" alt="Site photo"></a></div>
-            <div class="gallary-scroll-item"><a href="assets/img/project/project-img-9.png" class="venobox" data-gall="gallary1"><img src="assets/img/project/project-img-9.png" alt="Site photo"></a></div>
-          </div>
-        </div>
-        <div class="gallary-wrap gallery-scroll-direction-ltr">
-          <div class="gallery-scroll-wrap align-items-start">
-            <div class="gallary-scroll-item"><a href="assets/img/project/project-img-10.png" class="venobox" data-gall="gallary1"><img src="assets/img/project/project-img-10.png" alt="Site photo"></a></div>
-            <div class="gallary-scroll-item"><a href="assets/img/project/project-img-11.png" class="venobox" data-gall="gallary1"><img src="assets/img/project/project-img-11.png" alt="Site photo"></a></div>
-            <div class="gallary-scroll-item"><a href="assets/img/project/project-img-12.png" class="venobox" data-gall="gallary1"><img src="assets/img/project/project-img-12.png" alt="Site photo"></a></div>
-            <div class="gallary-scroll-item"><a href="assets/img/project/project-img-13.png" class="venobox" data-gall="gallary1"><img src="assets/img/project/project-img-13.png" alt="Site photo"></a></div>
-          </div>
-        </div>
-      </div>
+      <!-- ./ vv-faq-section -->
 
       <!-- Footer -->
       <div id="vv-footer-mount"></div>
@@ -702,12 +951,18 @@
         ];
         divMount.innerHTML = D.categories.map((c, idx) => `
           <a href="${c.href}" class="vv-div-row ${idx === 0 ? "is-active" : ""}" data-img="${imgs[idx]}" data-tag="0${idx + 1} / 06 • DIVISION" data-title="${c.title}" data-href="${c.href}">
-            <span class="vv-div-rnum">0${idx + 1}</span>
-            <div class="vv-div-rbody">
-              <h3>${c.title}</h3>
-              <p>${c.desc}</p>
+            <div class="vv-div-row-head">
+              <span class="vv-div-rnum">0${idx + 1}</span>
+              <div class="vv-div-rbody">
+                <h3>${c.title}</h3>
+                <p>${c.desc}</p>
+              </div>
+              <span class="vv-div-rarrow"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
             </div>
-            <span class="vv-div-rarrow"><i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            <div class="vv-div-inline-media">
+              <img src="${imgs[idx]}" alt="${c.title}">
+              <span class="vv-div-inline-go">Explore ${c.title} &rarr;</span>
+            </div>
           </a>
         `).join("");
 
@@ -716,7 +971,7 @@
         const pTitle = document.getElementById("vv-div-preview-title");
         const pLink = document.getElementById("vv-div-preview-link");
         divMount.querySelectorAll(".vv-div-row").forEach((row) => {
-          row.addEventListener("mouseenter", () => {
+          const activateRow = () => {
             divMount.querySelectorAll(".vv-div-row").forEach((r) => r.classList.remove("is-active"));
             row.classList.add("is-active");
             if (pImg && pImg.src !== row.dataset.img) {
@@ -729,6 +984,13 @@
             if (pTag) pTag.textContent = row.dataset.tag;
             if (pTitle) pTitle.textContent = row.dataset.title;
             if (pLink) pLink.href = row.dataset.href;
+          };
+          row.addEventListener("mouseenter", activateRow);
+          row.addEventListener("click", (e) => {
+            if (window.innerWidth <= 991 && !e.target.closest(".vv-div-inline-go") && !row.classList.contains("is-active")) {
+              e.preventDefault();
+              activateRow();
+            }
           });
         });
       }
@@ -744,7 +1006,7 @@
         invMount.innerHTML = featured.map((item) => {
           const bClass = item.badge === "Available" ? "vv-badge-available" : item.badge === "Reserved" ? "vv-badge-reserved" : "vv-badge-sold";
           return `
-          <div class="col-xl-3 col-lg-6 col-md-6">
+          <div class="col-xl-3 col-lg-6 col-md-6 swiper-slide">
             <div class="vv-prop-tile" style="--card-accent:${item.accent};">
               <div class="vv-pt-media">
                 <img class="vv-pt-bg" src="${item.img}" onerror="this.src='${item.fallback}'" alt="${item.title}">
@@ -769,8 +1031,55 @@
           </div>
         `;
         }).join("");
+
+        if (window.Swiper && document.querySelector(".vv-inv-swiper")) {
+          let invSwiper = null;
+          const mqInv = window.matchMedia("(max-width: 767px)");
+          const syncInvSwiper = () => {
+            if (mqInv.matches && !invSwiper) {
+              invSwiper = new Swiper(".vv-inv-swiper", {
+                loop: true,
+                speed: 550,
+                slidesPerView: 1,
+                spaceBetween: 14,
+                autoplay: {
+                  delay: 3800,
+                  disableOnInteraction: false
+                }
+              });
+            } else if (!mqInv.matches && invSwiper) {
+              invSwiper.destroy(true, true);
+              invSwiper = null;
+            }
+          };
+          syncInvSwiper();
+          mqInv.addEventListener("change", syncInvSwiper);
+        }
       }
     })();
+
+    const homeForm = document.getElementById("vv-home-form");
+    if (homeForm) {
+      const reqs = Array.from(homeForm.querySelectorAll("[required]"));
+      const hStatus = document.getElementById("hf-status");
+      reqs.forEach((el) => {
+        el.addEventListener("input", () => el.removeAttribute("aria-invalid"));
+      });
+      homeForm.addEventListener("submit", (e) => {
+        e.preventDefault();
+        let bad = null;
+        reqs.forEach((el) => {
+          if (!el.checkValidity()) {
+            el.setAttribute("aria-invalid", "true");
+            if (!bad) bad = el;
+          }
+        });
+        if (bad) { bad.focus(); return; }
+        hStatus.hidden = false;
+        hStatus.textContent = "Thank you! Your enquiry has been recorded. Our Bhagalpur team will contact you shortly.";
+        homeForm.reset();
+      });
+    }
 
     document.querySelectorAll(".vv-vm-tab").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -804,6 +1113,172 @@
         }
       });
     }
+
+    if (window.Swiper && document.querySelector(".vv-srv-swiper")) {
+      let srvSwiper = null;
+      const mq = window.matchMedia("(max-width: 767px)");
+      const syncSrvSwiper = () => {
+        if (mq.matches && !srvSwiper) {
+          srvSwiper = new Swiper(".vv-srv-swiper", {
+            loop: true,
+            speed: 550,
+            slidesPerView: 1,
+            spaceBetween: 14,
+            autoplay: {
+              delay: 3600,
+              disableOnInteraction: false
+            }
+          });
+        } else if (!mq.matches && srvSwiper) {
+          srvSwiper.destroy(true, true);
+          srvSwiper = null;
+        }
+      };
+      syncSrvSwiper();
+      mq.addEventListener("change", syncSrvSwiper);
+    }
+
+    // Mobile-only 1-by-1 sliders for Trust Strip & Verified Credentials
+    if (window.Swiper) {
+      const mqMob = window.matchMedia("(max-width: 767px)");
+      const mobSwipers = {};
+      const syncMobSwipers = () => {
+        [".vv-trust-swiper", ".vv-cred-swiper"].forEach((sel) => {
+          const el = document.querySelector(sel);
+          if (!el) return;
+          if (mqMob.matches && !mobSwipers[sel]) {
+            mobSwipers[sel] = new Swiper(sel, {
+              loop: true,
+              speed: 550,
+              slidesPerView: 1,
+              spaceBetween: 14,
+              autoplay: { delay: 3400, disableOnInteraction: false }
+            });
+          } else if (!mqMob.matches && mobSwipers[sel]) {
+            mobSwipers[sel].destroy(true, true);
+            delete mobSwipers[sel];
+          }
+        });
+      };
+      syncMobSwipers();
+      mqMob.addEventListener("change", syncMobSwipers);
+    }
+
+    if (window.Swiper && document.querySelector(".vv-testi-swiper")) {
+      const rosterBtns = Array.from(document.querySelectorAll("#vv-testi-roster .vv-ed-tab"));
+      const setActiveRoster = (idx) => {
+        rosterBtns.forEach((btn, i) => {
+          const active = i === idx;
+          btn.classList.toggle("is-active", active);
+          btn.setAttribute("aria-selected", active ? "true" : "false");
+        });
+      };
+      const testiSwiper = new Swiper(".vv-testi-swiper", {
+        loop: true,
+        effect: "fade",
+        fadeEffect: { crossFade: true },
+        speed: 550,
+        slidesPerView: 1,
+        autoplay: {
+          delay: 4800,
+          pauseOnMouseEnter: true,
+          disableOnInteraction: false
+        },
+        navigation: {
+          nextEl: ".vv-testi-next",
+          prevEl: ".vv-testi-prev"
+        },
+        on: {
+          slideChange: function () {
+            setActiveRoster(this.realIndex);
+          }
+        }
+      });
+      rosterBtns.forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const idx = Number(btn.dataset.slide || 0);
+          testiSwiper.slideToLoop(idx);
+          setActiveRoster(idx);
+        });
+      });
+    }
+
+    // Architectural Media Theater Controller
+    const galTabs = document.querySelectorAll("#vv-gal-filters .vv-gal-tab");
+    const playlistItems = Array.from(document.querySelectorAll("#vv-theater-list .vv-playlist-item"));
+    const stageImg = document.getElementById("vv-stage-img");
+    const stageVideo = document.getElementById("vv-stage-video");
+    const stageBadge = document.getElementById("vv-stage-badge");
+    const stagePlay = document.getElementById("vv-stage-play");
+    const stageCat = document.getElementById("vv-stage-cat");
+    const stageTitle = document.getElementById("vv-stage-title");
+    const stagePrev = document.getElementById("vv-stage-prev");
+    const stageNext = document.getElementById("vv-stage-next");
+
+    const loadStageItem = (item) => {
+      if (!item || !stageImg || !stageVideo) return;
+      playlistItems.forEach((p) => p.classList.remove("is-active"));
+      item.classList.add("is-active");
+
+      stageVideo.pause();
+      stageVideo.hidden = true;
+      stageVideo.removeAttribute("src");
+      stageImg.hidden = false;
+      stageImg.src = item.dataset.img;
+
+      if (stageCat) stageCat.innerHTML = item.dataset.cat || "";
+      if (stageTitle) stageTitle.innerHTML = item.dataset.title || "";
+      const isVideo = item.dataset.galType === "video" && item.dataset.video;
+      if (stageBadge) {
+        stageBadge.innerHTML = isVideo
+          ? `<i class="fa-solid fa-video" aria-hidden="true"></i> ${item.dataset.badge || "VIDEO"}`
+          : `<i class="fa-solid fa-camera" aria-hidden="true"></i> ${item.dataset.badge || "PHOTO"}`;
+        stageBadge.classList.toggle("is-video", Boolean(isVideo));
+      }
+      if (stagePlay) {
+        stagePlay.hidden = !isVideo;
+        stagePlay.dataset.activeVideo = item.dataset.video || "";
+      }
+    };
+
+    playlistItems.forEach((item) => {
+      item.addEventListener("click", () => loadStageItem(item));
+    });
+
+    if (stagePlay && stageVideo && stageImg) {
+      stagePlay.addEventListener("click", () => {
+        const src = stagePlay.dataset.activeVideo;
+        if (!src) return;
+        stageImg.hidden = true;
+        stagePlay.hidden = true;
+        stageVideo.hidden = false;
+        stageVideo.src = src;
+        stageVideo.play().catch(() => {});
+      });
+    }
+
+    const stepStage = (dir) => {
+      const visible = playlistItems.filter((p) => !p.hidden);
+      if (!visible.length) return;
+      const curIdx = visible.findIndex((p) => p.classList.contains("is-active"));
+      const nextIdx = (curIdx + dir + visible.length) % visible.length;
+      loadStageItem(visible[nextIdx]);
+    };
+    if (stagePrev) stagePrev.addEventListener("click", () => stepStage(-1));
+    if (stageNext) stageNext.addEventListener("click", () => stepStage(1));
+
+    galTabs.forEach((tab) => {
+      tab.addEventListener("click", () => {
+        const filter = tab.dataset.galFilter;
+        galTabs.forEach((t) => t.classList.remove("is-active"));
+        tab.classList.add("is-active");
+        playlistItems.forEach((item) => {
+          item.hidden = !(filter === "all" || item.dataset.galType === filter);
+        });
+        const firstVisible = playlistItems.find((p) => !p.hidden);
+        if (firstVisible) loadStageItem(firstVisible);
+      });
+    });
   </script>
   <script>
     (function () {
@@ -834,6 +1309,81 @@
           usingA = !usingA;
         });
       });
+    })();
+  </script>
+  <script>
+    (function () {
+      // 1. Preloader dismiss
+      const preloader = document.getElementById("vv-preloader");
+      const hidePreloader = () => {
+        if (!preloader || preloader.classList.contains("is-done")) return;
+        preloader.classList.add("is-done");
+        setTimeout(() => { preloader.remove(); }, 500);
+      };
+      if (document.readyState === "complete") {
+        setTimeout(hidePreloader, 350);
+      } else {
+        window.addEventListener("load", () => setTimeout(hidePreloader, 350));
+        setTimeout(hidePreloader, 1200);
+      }
+
+      // 2. Top Scroll Progress Bar + Subtle Hero Parallax
+      const progBar = document.getElementById("vv-scroll-progress");
+      const heroBgs = document.querySelectorAll(".vv-hero-ref-bg");
+      const updateProgress = () => {
+        const sy = window.scrollY;
+        if (progBar) {
+          const max = document.documentElement.scrollHeight - window.innerHeight;
+          const pct = max > 0 ? Math.min(100, Math.max(0, (sy / max) * 100)) : 0;
+          progBar.style.width = pct + "%";
+        }
+        if (sy < 700 && heroBgs.length) {
+          const shift = Math.round(sy * 0.18);
+          heroBgs.forEach((bg) => {
+            bg.style.transform = `translate3d(0, ${shift}px, 0) scale(1.04)`;
+          });
+        }
+      };
+      window.addEventListener("scroll", updateProgress, { passive: true });
+      updateProgress();
+
+      // 3. Directional & Staggered Scroll Choreography (IntersectionObserver)
+      const sections = Array.from(document.querySelectorAll("main > section:not(.vv-hero-ref), #vv-footer-mount footer"));
+      sections.forEach((sec) => sec.classList.add("vv-sec-reveal"));
+
+      const leftEls = Array.from(document.querySelectorAll(".vv-about-media, .vv-div-preview-wrap, .vv-clarity-box, .vv-theater-stage, .vv-faq-section .col-lg-4"));
+      const rightEls = Array.from(document.querySelectorAll(".vv-about-copy, .vv-material-band, .vv-theater-list, .vv-faq-section .col-lg-8"));
+      leftEls.forEach((el) => el.classList.add("vv-reveal-left"));
+      rightEls.forEach((el) => el.classList.add("vv-reveal-right"));
+
+      const items = Array.from(document.querySelectorAll(
+        "main section:not(.vv-hero-ref) .vv-about-eyebrow, " +
+        "main section:not(.vv-hero-ref) .vv-about-title, " +
+        ".vv-ref-bar-item, .vv-srv-card, .vv-div-row, " +
+        ".vv-prop-tile, .vv-cred-item, .vv-cred-note, " +
+        ".vv-playlist-item, .vv-ed-slide, .vv-ed-tabs, .vv-home-acc .accordion-item, " +
+        ".vv-footer-pro .vv-ft-top-band, .vv-footer-pro .vv-ft-mid-band, .vv-footer-pro .vv-ft-corridor-strip"
+      ));
+
+      items.forEach((el, idx) => {
+        el.classList.add("vv-reveal");
+        el.style.transitionDelay = ((idx % 5) * 80) + "ms";
+      });
+
+      const allAnimated = [...sections, ...leftEls, ...rightEls, ...items];
+      if ("IntersectionObserver" in window) {
+        const io = new IntersectionObserver((entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("is-visible");
+              io.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.06, rootMargin: "0px 0px -20px 0px" });
+        allAnimated.forEach((el) => io.observe(el));
+      } else {
+        allAnimated.forEach((el) => el.classList.add("is-visible"));
+      }
     })();
   </script>
 </body>

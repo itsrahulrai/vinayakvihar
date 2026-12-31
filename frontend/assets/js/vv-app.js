@@ -44,14 +44,16 @@
                 <div class="header-logo d-lg-block">
                   <a href="index.html" class="vv-logo-lockup">
                     <span class="vv-logo-mark" aria-hidden="true">
-                      <svg width="42" height="42" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <rect x="1" y="1" width="34" height="34" rx="4" stroke="#CAA05C" stroke-width="1.5"/>
-                        <path d="M9 11L15 25L18 18L21 25L27 11" stroke="#CAA05C" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+                      <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="1.5" y="1.5" width="41" height="41" rx="4" fill="#0B1220" stroke="#CAA05C" stroke-width="1.6"/>
+                        <path d="M9.5 17.5L22 8.5L34.5 17.5" stroke="#F0C97D" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
+                        <path d="M12 19.5L17.5 33L22 22.5L26.5 33L32 19.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+                        <path d="M17.5 19.5L22 29.5L26.5 19.5" stroke="#CAA05C" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter"/>
+                        <line x1="10" y1="36.5" x2="34" y2="36.5" stroke="#CAA05C" stroke-width="1.5" stroke-linecap="square"/>
                       </svg>
                     </span>
                     <span class="vv-logo-text">
                       <span class="vv-logo-name">VINAYAK VIHAR</span>
-                      <span class="vv-logo-sub">Construction &amp; Developer's</span>
                     </span>
                   </a>
                 </div>
@@ -125,23 +127,39 @@
       <div class="mobile-side-menu">
         <div class="side-menu-content">
           <div class="side-menu-head">
-            <a href="index.html" class="vv-logo-lockup is-dark">
-              <span class="vv-logo-mark">VV</span>
+            <a href="index.html" class="vv-logo-lockup">
+              <span class="vv-logo-mark" aria-hidden="true">
+                <svg width="34" height="34" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                  <rect x="1.5" y="1.5" width="41" height="41" rx="4" fill="#0B1220" stroke="#CAA05C" stroke-width="1.6"/>
+                  <path d="M9.5 17.5L22 8.5L34.5 17.5" stroke="#F0C97D" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
+                  <path d="M12 19.5L17.5 33L22 22.5L26.5 33L32 19.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+                  <path d="M17.5 19.5L22 29.5L26.5 19.5" stroke="#CAA05C" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter"/>
+                  <line x1="10" y1="36.5" x2="34" y2="36.5" stroke="#CAA05C" stroke-width="1.5" stroke-linecap="square"/>
+                </svg>
+              </span>
               <span class="vv-logo-text">
                 <span class="vv-logo-name">VINAYAK VIHAR</span>
-                <span class="vv-logo-sub">Bhagalpur, Bihar</span>
               </span>
             </a>
-            <button class="mobile-side-menu-close" aria-label="Close mobile menu"><i class="fa-regular fa-xmark"></i></button>
+            <button type="button" class="mobile-side-menu-close" aria-label="Close mobile menu">&times;</button>
           </div>
           <div class="side-menu-wrap"></div>
           <div class="side-menu-contact">
-            <div class="side-menu-header"><h3>Contact Us</h3></div>
+            <div class="vv-mob-cta">
+              <button type="button" class="vv-ft-btn-gold w-100" data-vv-enquire="Site Visit / Consultation">Request Site Visit &rarr;</button>
+            </div>
             <ul class="side-menu-list">
-              <li><i class="fas fa-map-marker-alt"></i><p>${DATA.company.city}</p></li>
-              <li><i class="fas fa-phone"></i><a href="${DATA.company.phoneHref}">${DATA.company.phoneDisplay}</a></li>
-              <li><i class="fas fa-envelope-open-text"></i><a href="mailto:${DATA.company.email}">${DATA.company.email}</a></li>
+              <li><i class="fa-solid fa-phone" aria-hidden="true"></i><a href="${DATA.company.phoneHref}">${DATA.company.phoneDisplay}</a></li>
+              <li><i class="fa-solid fa-envelope" aria-hidden="true"></i><a href="mailto:${DATA.company.email}">${DATA.company.email}</a></li>
+              <li><i class="fa-solid fa-location-dot" aria-hidden="true"></i><span>${DATA.company.city}</span></li>
             </ul>
+            <div class="vv-ft-social mt-3">
+              <a href="#" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+              <a href="#" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+              <a href="#" aria-label="YouTube" title="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+              <a href="https://wa.me/${DATA.company.whatsappNumber}" target="_blank" rel="noopener" aria-label="WhatsApp" title="WhatsApp"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></a>
+              <a href="https://www.google.com/maps/search/Bhagalpur+Bihar" target="_blank" rel="noopener" aria-label="Google Maps" title="Find Us on Google Maps"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i></a>
+            </div>
           </div>
         </div>
       </div>
@@ -154,85 +172,136 @@
     if (!mount) return;
 
     mount.innerHTML = `
-      <footer class="footer-section overflow-hidden">
-        <div class="footer-bg" data-background="assets/img/bg-img/footer-bg.png"></div>
-        <div class="footer-shade"></div>
-        <div class="container container-2">
-          <div class="row footer-wrap">
-            <div class="col-lg-3 col-md-6">
-              <div class="footer-widget">
-                <div class="widget-header">
-                  <div class="footer-logo">
-                    <a href="index.html" class="vv-logo-lockup">
-                      <span class="vv-logo-mark">VV</span>
-                      <span class="vv-logo-text">
-                        <span class="vv-logo-name">VINAYAK VIHAR</span>
-                        <span class="vv-logo-sub">Construction &amp; Developer's</span>
-                      </span>
-                    </a>
-                  </div>
+      <footer class="vv-footer-pro">
+        <div class="container">
+          <!-- Top Full-Width Horizontal Band (Brand + Primary CTA) -->
+          <div class="vv-ft-top-band">
+            <div class="vv-ft-brand-col">
+              <a href="index.html" class="vv-logo-lockup">
+                <span class="vv-logo-mark" aria-hidden="true">
+                  <svg width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="1.5" y="1.5" width="41" height="41" rx="4" fill="#0B1220" stroke="#CAA05C" stroke-width="1.6"/>
+                    <path d="M9.5 17.5L22 8.5L34.5 17.5" stroke="#F0C97D" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter"/>
+                    <path d="M12 19.5L17.5 33L22 22.5L26.5 33L32 19.5" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="square" stroke-linejoin="miter"/>
+                    <path d="M17.5 19.5L22 29.5L26.5 19.5" stroke="#CAA05C" stroke-width="1.6" stroke-linecap="square" stroke-linejoin="miter"/>
+                    <line x1="10" y1="36.5" x2="34" y2="36.5" stroke="#CAA05C" stroke-width="1.5" stroke-linecap="square"/>
+                  </svg>
+                </span>
+                <span class="vv-logo-text">
+                  <span class="vv-logo-name">VINAYAK VIHAR</span>
+                </span>
+              </a>
+              <p class="vv-ft-tagline"><span>${DATA.company.tagline}</span></p>
+              <p class="vv-ft-pillars">${DATA.company.pillars.join(" &bull; ")}</p>
+            </div>
+
+            <div class="vv-ft-cta-box">
+              <div class="vv-ft-cta-text">
+                <div class="vv-ft-eyebrow">
+                  <span class="vv-ft-eyebrow-line"></span>
+                  <span>START YOUR PROJECT</span>
                 </div>
-                <p class="mb-10"><strong>${DATA.company.tagline}.</strong><br>BUILD • DEVELOP • SELL • CONNECT</p>
-                <p class="mb-0">${DATA.company.address}</p>
+                <h3 class="vv-ft-statement">Build Your <span>Dream</span> in Bhagalpur</h3>
+              </div>
+              <div class="vv-ft-actions">
+                <button type="button" class="vv-ft-btn-gold" data-vv-enquire="Site Visit / Consultation">Request Site Visit &rarr;</button>
+                <a href="https://wa.me/${DATA.company.whatsappNumber}" target="_blank" rel="noopener" class="vv-ft-btn-wa"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> WhatsApp</a>
               </div>
             </div>
+          </div>
 
-            <div class="col-lg-3 col-md-6">
-              <div class="footer-widget footer-col-2">
-                <ul class="footer-list">
-                  <li><a href="about.html">About Us</a></li>
-                  <li><a href="we-build.html">We Build (Services)</a></li>
-                  <li><a href="our-work.html">Our Work</a></li>
-                  <li><a href="land-for-sale.html">Land for Sale</a></li>
-                  <li><a href="farmland.html">Farmland</a></li>
-                  <li><a href="farmhouse.html">Farmhouse</a></li>
-                </ul>
-              </div>
+          <!-- Middle Full-Width 4-Column Directory (with Direct Concierge) -->
+          <div class="vv-ft-mid-band">
+            <div class="vv-ft-col">
+              <h4>We Build</h4>
+              <ul>
+                <li><a href="service-details.html?service=residential">Residential Buildings</a></li>
+                <li><a href="service-details.html?service=commercial">Commercial Buildings</a></li>
+                <li><a href="service-details.html?service=government">Govt. &amp; Institutional</a></li>
+                <li><a href="service-details.html?service=interior">Interior Work</a></li>
+                <li><a href="service-details.html?service=exterior">Exterior Work</a></li>
+                <li><a href="service-details.html?service=planning">Planning &amp; Estimation</a></li>
+                <li><a href="service-details.html?service=materials">Material Supply</a></li>
+              </ul>
             </div>
 
-            <div class="col-lg-3 col-md-6">
-              <div class="footer-widget footer-col-2 pl-0">
-                <ul class="footer-list">
-                  <li><a href="registration.html">Registration Details</a></li>
-                  <li><a href="gallery.html">Site Gallery</a></li>
-                  <li><a href="faq.html">FAQ &amp; Insights</a></li>
-                  <li><a href="privacy-terms.html">Privacy &amp; Terms</a></li>
-                  <li><a href="contact.html">Contact Us</a></li>
-                </ul>
-              </div>
+            <div class="vv-ft-col">
+              <h4>Properties</h4>
+              <ul>
+                <li><a href="our-work.html">Our Work (Projects)</a></li>
+                <li><a href="land-for-sale.html">Land for Sale (Plots)</a></li>
+                <li><a href="farmland.html">Farmland Listings</a></li>
+                <li><a href="farmhouse.html">Farmhouse Properties</a></li>
+              </ul>
             </div>
 
-            <div class="col-lg-3 col-md-6">
-              <div class="footer-widget">
-                <div class="footer-address">
-                  <a class="number" href="${DATA.company.phoneHref}">${DATA.company.phoneDisplay}</a>
-                  <a class="mail" href="mailto:${DATA.company.email}">${DATA.company.email}</a>
-                  <ul class="social-list">
-                    <li><a href="https://wa.me/${DATA.company.whatsappNumber}" target="_blank" rel="noopener">WhatsApp</a></li>
-                    <li><a href="#">Facebook</a></li>
-                    <li><a href="#">Instagram</a></li>
-                    <li><a href="#">Google Maps</a></li>
-                  </ul>
+            <div class="vv-ft-col">
+              <h4>Company</h4>
+              <ul>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="registration.html">Registration &amp; RERA</a></li>
+                <li><a href="gallery.html">Site Gallery</a></li>
+                <li><a href="faq.html">FAQ &amp; Insights</a></li>
+                <li><a href="privacy-terms.html">Privacy &amp; Terms</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+              </ul>
+            </div>
+
+            <div class="vv-ft-col">
+              <h4>Office &amp; Concierge</h4>
+              <div class="vv-ft-concierge">
+                <span class="vv-ft-clabel">DIRECT CONCIERGE &bull; BHAGALPUR</span>
+                <a href="${DATA.company.phoneHref}" class="vv-ft-phone">${DATA.company.phoneDisplay}</a>
+                <a href="mailto:${DATA.company.email}" class="vv-ft-mail">${DATA.company.email}</a>
+                <div class="vv-ft-concierge-meta">
+                  <p class="vv-ft-meta"><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ${DATA.company.city}</p>
+                  <p class="vv-ft-meta"><i class="fa-regular fa-clock" aria-hidden="true"></i> ${DATA.company.hours}</p>
+                </div>
+                <div class="vv-ft-social mt-3">
+                  <a href="#" aria-label="Facebook" title="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+                  <a href="#" aria-label="Instagram" title="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+                  <a href="#" aria-label="YouTube" title="YouTube"><i class="fa-brands fa-youtube" aria-hidden="true"></i></a>
+                  <a href="https://www.google.com/maps/search/Bhagalpur+Bihar" target="_blank" rel="noopener" aria-label="Google Maps" title="Find Us on Google Maps"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i></a>
                 </div>
               </div>
             </div>
           </div>
-        </div>
-        <div class="copyright-area">
-          <div class="container">
-            <div class="copyright-content">
-              <p>&copy; <span id="vv-year"></span> Vinayak Vihar Construction &amp; Developer's. All Rights Reserved.</p>
+
+          <!-- Service Corridors & Compliance Strip -->
+          <div class="vv-ft-corridor-strip">
+            <div class="vv-ft-chips">
+              <span class="vv-ft-strip-lbl">SERVICE CORRIDORS</span>
+              <span>Bhagalpur</span>
+              <span>Zero Mile</span>
+              <span>Sabour</span>
+              <span>Tilkamanjhi</span>
+              <span>Kahalgaon</span>
+              <span>Sultanganj</span>
+              <span>Naugachia</span>
+            </div>
+            <div class="vv-ft-trust-bar">
+              <span class="vv-ft-trust-item"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> GST Registered</span>
+              <span class="vv-ft-trust-item"><i class="fa-solid fa-certificate" aria-hidden="true"></i> Trade Licensed</span>
+              <span class="vv-ft-trust-item"><i class="fa-solid fa-scale-balanced" aria-hidden="true"></i> RERA Verified</span>
+            </div>
+          </div>
+
+          <!-- Bottom Bar -->
+          <div class="vv-ft-bottom">
+            <span>&copy; <span id="vv-year"></span> Vinayak Vihar Construction &amp; Developer's. All Rights Reserved.</span>
+            <div class="vv-ft-bottom-right">
+              <button type="button" class="vv-ft-top-btn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">Back to Top &uarr;</button>
             </div>
           </div>
         </div>
-        <div class="footer-text"><span>vinayak</span></div>
       </footer>
 
-      <div class="vv-mobile-sticky-cta" aria-label="Quick contact actions">
-        <a href="${DATA.company.phoneHref}" class="btn btn-dark flex-fill rounded-pill"><i class="fa-solid fa-phone me-1"></i> Call</a>
-        <a href="https://wa.me/${DATA.company.whatsappNumber}" target="_blank" rel="noopener" class="btn btn-success flex-fill rounded-pill"><i class="fa-brands fa-whatsapp me-1"></i> WhatsApp</a>
-        <button type="button" class="btn btn-warning flex-fill rounded-pill fw-semibold" data-vv-enquire="Quick Enquiry">Enquire</button>
-      </div>
+      <a href="${DATA.company.phoneHref}" class="vv-float-fab vv-float-call" aria-label="Call Vinayak Vihar" title="Call ${DATA.company.phoneDisplay}">
+        <i class="fa-solid fa-phone" aria-hidden="true"></i>
+      </a>
+      <a href="https://wa.me/${DATA.company.whatsappNumber}" target="_blank" rel="noopener" class="vv-float-fab vv-float-wa" aria-label="Chat on WhatsApp" title="WhatsApp">
+        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+      </a>
     `;
 
     const yr = document.getElementById("vv-year");
@@ -352,6 +421,90 @@
   // Mount immediately so Antra's jQuery/meanmenu/main.js sees the DOM on ready
   renderHeader();
   renderFooter();
+
+  // Direct mobile drawer menu controller (independent of meanmenu/jQuery)
+  (function initMobileDrawer() {
+    const sideMenu = document.querySelector(".mobile-side-menu");
+    const sideOverlay = document.querySelector(".mobile-side-menu-overlay");
+    const sideWrap = document.querySelector(".mobile-side-menu .side-menu-wrap");
+    const toggles = document.querySelectorAll(".mobile-side-menu-toggle");
+    const closeBtn = document.querySelector(".mobile-side-menu-close");
+
+    if (sideWrap && !sideWrap.innerHTML.trim()) {
+      const link = (href, label, icon) =>
+        `<li class="${isCurrent(href) ? "is-active" : ""}"><a href="${href}"><span class="vv-mob-lbl"><i class="${icon} vv-mob-ico" aria-hidden="true"></i>${label}</span><i class="fa-solid fa-chevron-right vv-mob-chev" aria-hidden="true"></i></a></li>`;
+      sideWrap.innerHTML = `
+        <nav aria-label="Mobile navigation">
+          <ul class="vv-mob-nav">
+            ${link("index.html", "Home", "fa-solid fa-house")}
+            <li class="vv-mob-drop ${isCurrent("we-build.html") || isCurrent("service-details.html") ? "is-active" : ""}">
+              <button type="button" class="vv-mob-drop-btn" aria-expanded="false">
+                <span class="vv-mob-lbl"><i class="fa-solid fa-helmet-safety vv-mob-ico" aria-hidden="true"></i>We Build</span>
+                <i class="fa-solid fa-chevron-down vv-mob-chev" aria-hidden="true"></i>
+              </button>
+              <ul class="vv-mob-sub" hidden>
+                <li><a href="we-build.html">All Services Overview</a></li>
+                <li><a href="service-details.html?service=residential">Residential Buildings</a></li>
+                <li><a href="service-details.html?service=commercial">Commercial Buildings</a></li>
+                <li><a href="service-details.html?service=government">Govt. &amp; Institutional</a></li>
+                <li><a href="service-details.html?service=interior">Interior Work</a></li>
+                <li><a href="service-details.html?service=exterior">Exterior Work</a></li>
+                <li><a href="service-details.html?service=planning">Planning &amp; Estimation</a></li>
+                <li><a href="service-details.html?service=materials">Material Supply</a></li>
+              </ul>
+            </li>
+            ${link("our-work.html", "Our Work", "fa-solid fa-briefcase")}
+            ${link("land-for-sale.html", "Land for Sale", "fa-solid fa-map-location-dot")}
+            ${link("farmland.html", "Farmland", "fa-solid fa-seedling")}
+            ${link("farmhouse.html", "Farmhouse", "fa-solid fa-house-chimney")}
+            <li class="vv-mob-drop ${isCurrent("about.html") || isCurrent("registration.html") || isCurrent("gallery.html") || isCurrent("faq.html") || isCurrent("privacy-terms.html") ? "is-active" : ""}">
+              <button type="button" class="vv-mob-drop-btn" aria-expanded="false">
+                <span class="vv-mob-lbl"><i class="fa-solid fa-building vv-mob-ico" aria-hidden="true"></i>Company</span>
+                <i class="fa-solid fa-chevron-down vv-mob-chev" aria-hidden="true"></i>
+              </button>
+              <ul class="vv-mob-sub" hidden>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="registration.html">Registration &amp; RERA</a></li>
+                <li><a href="gallery.html">Site Gallery</a></li>
+                <li><a href="faq.html">FAQ &amp; Insights</a></li>
+                <li><a href="privacy-terms.html">Privacy &amp; Terms</a></li>
+              </ul>
+            </li>
+            ${link("contact.html", "Contact", "fa-solid fa-phone")}
+          </ul>
+        </nav>
+      `;
+
+      sideWrap.querySelectorAll(".vv-mob-drop-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const parent = btn.closest(".vv-mob-drop");
+          const sub = parent ? parent.querySelector(".vv-mob-sub") : null;
+          if (!parent || !sub) return;
+          const opening = sub.hidden;
+          sub.hidden = !opening;
+          parent.classList.toggle("is-open", opening);
+          btn.setAttribute("aria-expanded", opening ? "true" : "false");
+        });
+      });
+    }
+
+    const closeMenu = () => {
+      if (sideMenu) sideMenu.classList.remove("is-open");
+      if (sideOverlay) sideOverlay.classList.remove("is-open");
+    };
+
+    toggles.forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        if (sideMenu) sideMenu.classList.toggle("is-open");
+        if (sideOverlay) sideOverlay.classList.toggle("is-open");
+      });
+    });
+
+    if (closeBtn) closeBtn.addEventListener("click", closeMenu);
+    if (sideOverlay) sideOverlay.addEventListener("click", closeMenu);
+  })();
 
   // Sticky white-bg / black-text navbar on scroll
   function syncStickyHeader() {
